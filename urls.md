@@ -2,6 +2,10 @@ Epson JavaPOS JDK
 https://download.epson-biz.com/modules/pos/index.php?page=prod&pcat=3&pid=30
 JavaPOS ADK
 
+How to install epson driver enzo
+http://stackoverflow.com/questions/25164525/java-pos-printer-error
+
+
 
 Epson ESC/POS Quick Reference
 https://download.epson-biz.com/modules/pos/index.php?page=doc&dcat=27
