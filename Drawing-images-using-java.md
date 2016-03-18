@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/18800717/convert-text-content-to-image
